@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "High Contrast Toggle for Paperpile PDF viewer",
+  "version": "1.0",
+  "description": "Toggle high contrast mode for Paperpile PDF viewer.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
