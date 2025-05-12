@@ -15,7 +15,7 @@ function toggleHighContrast() {
     // Add a style tag to apply high contrast
     const style = document.createElement('style');
     style.id = styleId;
-    style.textContent = `canvas { filter: invert(1) contrast(1) !important; }`;
+    style.textContent = `embed, canvas { filter: invert(1) contrast(1) !important; }`;
     document.head.appendChild(style);
   }
 }

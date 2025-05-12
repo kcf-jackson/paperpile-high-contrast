@@ -20,5 +20,5 @@ If you prefer not to install an extension, you can use this one-liner in the bro
 ```javascript
 document.getElementById('high-contrast-pdf') ? 
     document.getElementById('high-contrast-pdf').remove() : 
-    document.head.insertAdjacentHTML('beforeend', '<style id="high-contrast-pdf">canvas { filter: invert(1) contrast(1) !important; }</style>');
+    document.head.insertAdjacentHTML('beforeend', '<style id="high-contrast-pdf">embed, canvas { filter: invert(1) contrast(1) !important; }</style>');
 ```
