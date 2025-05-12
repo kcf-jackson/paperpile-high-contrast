@@ -3,6 +3,11 @@
 Just a simple chrome extension to toggle high contrast mode in Paperpile's PDF viewer.
 
 
+## Screenshot
+
+![screenshot](screenshot.png)
+
+
 ## Installation
 
 Unzip the contents of this repository and load it as an unpacked extension in Chrome.
