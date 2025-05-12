@@ -2,6 +2,7 @@
 
 Just a simple chrome extension to toggle high contrast mode in Paperpile's PDF viewer.
 
+
 ## Installation
 
 Unzip the contents of this repository and load it as an unpacked extension in Chrome.
@@ -11,3 +12,13 @@ Unzip the contents of this repository and load it as an unpacked extension in Ch
 4. The extension should now be loaded and ready to use.
 5. Open the Paperpile PDF viewer and click on the extension icon to toggle high contrast mode.
 
+
+## No installation one-liner
+
+If you prefer not to install an extension, you can use this one-liner in the browser console:
+
+```javascript
+document.getElementById('high-contrast-pdf') ? 
+    document.getElementById('high-contrast-pdf').remove() : 
+    document.head.insertAdjacentHTML('beforeend', '<style id="high-contrast-pdf">canvas { filter: invert(1) contrast(1) !important; }</style>');
+```

@@ -9,8 +9,10 @@ function toggleHighContrast() {
   const styleId = 'high-contrast-style';
   const existing = document.getElementById(styleId);
   if (existing) {
-    existing.remove();  // Toggle off
+    // Remove the style tag if it exists
+    existing.remove();
   } else {
+    // Add a style tag to apply high contrast
     const style = document.createElement('style');
     style.id = styleId;
     style.textContent = `canvas { filter: invert(1) contrast(1) !important; }`;
