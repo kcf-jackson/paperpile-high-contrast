@@ -1,10 +1,11 @@
 {
   "manifest_version": 3,
   "name": "High Contrast Toggle for Paperpile PDF viewer",
-  "version": "1.0",
-  "description": "Toggle high contrast mode for Paperpile PDF viewer.",
+  "version": "1.1",
+  "description": "Toggle high contrast mode and replace citation links in Paperpile PDF viewer.",
   "permissions": ["scripting", "activeTab"],
   "action": {
+    "default_popup": "popup.html",
     "default_icon": {
       "16": "icon.png",
       "48": "icon.png",
